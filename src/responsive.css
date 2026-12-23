@@ -1,0 +1,765 @@
+/* Music and typing */
+.studio,
+.practice-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(345px, 30%, 430px);
+  gap: var(--gap);
+  align-items: start;
+}
+.studio > section,
+.practice-main {
+  grid-column: 1;
+  grid-row: 1;
+}
+.player-card,
+.test-config,
+.test-session-card,
+.lyrics-panel,
+.info-card,
+.settings-panel,
+.about-card {
+  background: var(--glass);
+  border: 1px solid var(--edge);
+  border-radius: var(--r);
+  box-shadow: var(--shadow);
+  padding: var(--pad);
+  backdrop-filter: blur(18px);
+}
+.test-config,
+.test-session-card,
+.lyrics-panel {
+  background: color-mix(in srgb, var(--base) 74%, var(--raised));
+}
+[data-theme='light'] :is(.test-config, .test-session-card, .lyrics-panel) {
+  background: var(--raised);
+}
+.test-config-heading,
+.duration-heading,
+.test-countdown,
+.test-actions,
+.practice-top,
+.panel-head,
+.time-row,
+.progress-label,
+.word-count,
+.quick-head,
+.player-settings,
+.custom-duration {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.test-config h3 {
+  margin-top: 8px;
+  font-size: 22px;
+}
+.test-config-heading {
+  flex-wrap: wrap;
+}
+.test-config-heading select {
+  width: min(100%, 350px);
+  background: var(--raised);
+}
+.duration-heading {
+  margin: 26px 0 18px;
+  padding-top: 24px;
+  border-top: 1px solid var(--edge);
+}
+.duration-selection,
+.test-countdown b {
+  font-size: clamp(27px, 3vw, 42px);
+  font-weight: 750;
+  color: var(--accent);
+  letter-spacing: -0.04em;
+}
+.duration-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.duration-option {
+  padding: 20px 5px;
+  flex-direction: column;
+  border: 1px solid var(--edge);
+  background: var(--wash);
+  border-radius: 16px;
+  gap: 3px;
+}
+.duration-option b {
+  font-size: 19px;
+}
+.duration-option small {
+  font-weight: 500;
+  color: var(--muted);
+  font-size: 12px;
+}
+.duration-option:is(:hover, .selected) {
+  border-color: var(--primary);
+  background: var(--soft);
+  color: var(--accent);
+}
+.duration-option.selected {
+  box-shadow:
+    inset 0 0 0 1px var(--primary),
+    0 4px 24px #7457df16;
+}
+.custom-duration {
+  margin-top: 20px;
+  justify-content: start;
+  flex-wrap: wrap;
+}
+.custom-duration input {
+  width: 105px;
+  margin-left: 10px;
+}
+.test-start {
+  margin-top: 24px;
+  width: 100%;
+  min-height: 52px;
+}
+.test-countdown {
+  background: var(--soft);
+  border-radius: 15px;
+  padding: 0 20px;
+  margin-bottom: 20px;
+  min-height: 56px;
+}
+.test-countdown small,
+.test-stats small,
+.stat-box small,
+.exercise-stats small,
+.line-count,
+.test-progress,
+.progress-label,
+.word-count,
+.history-panel small {
+  font-size: 11px;
+  color: var(--muted);
+  text-transform: uppercase;
+  font-weight: 750;
+  letter-spacing: 0.09em;
+}
+.test-countdown small {
+  color: var(--accent);
+}
+.stat-row,
+.test-stats,
+.exercise-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+.test-stats {
+  grid-template-columns: repeat(5, 1fr);
+}
+.stat-box,
+.test-stats > div,
+.exercise-stats > div {
+  display: grid;
+  gap: 4px;
+  align-content: start;
+}
+.stat-box {
+  padding: 17px 12%;
+  background: var(--glass);
+  border-radius: 16px;
+  border: 1px solid var(--edge);
+}
+.stat-box b,
+.test-stats b,
+.exercise-stats b {
+  font-size: clamp(23px, 2vw, 32px);
+  letter-spacing: -0.045em;
+  line-height: 1.25;
+}
+.stat-box:nth-child(2) b,
+.test-stats > div:nth-child(3) b,
+.exercise-stats > div:nth-child(2) b {
+  color: var(--ok);
+}
+.stat-box:nth-child(3) b,
+.test-stats > div:nth-child(4) b {
+  color: var(--bad);
+}
+.stat-box:nth-child(4) b {
+  color: var(--accent);
+}
+.stat-box i {
+  font-style: normal;
+  font-size: 0.75em;
+}
+.stat-box span {
+  display: none;
+}
+.lyrics-view,
+.test-lyrics-window,
+.exercise-passage {
+  overflow-y: auto;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  font: 500 clamp(19px, 1.55vw, 26px)/1.75 var(--code);
+  cursor: text;
+  scrollbar-color: var(--edge) transparent;
+  scrollbar-width: thin;
+  tab-size: 3;
+}
+.lyrics-view,
+.test-lyrics-window {
+  height: clamp(230px, 31vh, 410px);
+  margin: 18px 0;
+  overscroll-behavior: contain;
+  border-block: 1px solid var(--edge);
+  padding-block: 14px;
+}
+.lyric-line {
+  padding: 4px 12px;
+  border-left: 3px solid transparent;
+  color: var(--muted);
+  border-radius: 4px 12px 12px 4px;
+}
+.lyric-line.current {
+  color: var(--text);
+}
+.lyric-line.song-current {
+  border-color: var(--violet);
+  background: var(--soft);
+  color: var(--text);
+}
+.correct {
+  color: var(--ok);
+}
+.incorrect {
+  color: var(--bad);
+  background: color-mix(in srgb, var(--bad) 14%, transparent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.cursor {
+  position: relative;
+  background: color-mix(in srgb, var(--violet) 28%, transparent);
+  color: var(--text);
+  border-radius: 3px;
+}
+.cursor::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -1px;
+  width: 2px;
+  background: var(--accent);
+  animation: blink 0.92s step-end infinite;
+}
+.cursor:empty::after {
+  content: '↵';
+  color: var(--accent);
+}
+@keyframes blink {
+  50% {
+    opacity: 0.25;
+  }
+}
+textarea.typing-input {
+  height: 84px;
+  min-height: 56px;
+  background: var(--wash);
+  font: 500 18px/1.5 var(--code);
+  scroll-margin-block: 110px;
+}
+textarea.typing-input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--soft);
+}
+textarea::placeholder {
+  color: var(--muted);
+}
+.test-progress {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 7px;
+}
+.test-progress,
+.progress-footer,
+.lyrics-panel {
+  margin-top: 18px;
+}
+.test-progress i,
+.progress-track {
+  height: 6px;
+  background: var(--edge);
+  border-radius: 6px;
+  grid-column: 1/-1;
+}
+.progress-track {
+  margin: 7px 0;
+}
+.test-progress em,
+.progress-track i {
+  display: block;
+  border-radius: inherit;
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary), var(--cyan));
+  transition: width 0.22s;
+}
+.test-actions,
+.practice-toolbar {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.test-result-copy,
+.test-instructions,
+.shortcut,
+.sync-option,
+.time-row {
+  font-size: 13px;
+  color: var(--muted);
+}
+.test-result-copy {
+  flex: 1 1 200px;
+}
+.test-instructions {
+  margin-top: 14px;
+}
+.shortcut {
+  margin-left: auto;
+  align-self: center;
+}
+.practice-toolbar .tool-button,
+.player-info button {
+  padding: 8px 12px;
+  min-height: 42px;
+  font-size: 13px;
+}
+.tool-active {
+  color: var(--accent);
+  background: var(--soft);
+}
+.toggle,
+.toggle-button {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  background: var(--edge);
+  width: 32px;
+  height: 18px;
+  padding: 2px;
+  border-radius: 20px;
+  transition: background 0.2s;
+  flex: none;
+}
+.toggle i,
+.toggle-button i {
+  width: 14px;
+  height: 14px;
+  background: var(--text);
+  border-radius: 50%;
+  transition: transform 0.2s;
+}
+.toggle-button {
+  width: 48px;
+  height: 28px;
+  padding: 4px;
+}
+.toggle-button i {
+  width: 20px;
+  height: 20px;
+}
+.on,
+.tool-active .toggle {
+  background: var(--primary);
+}
+.on i {
+  transform: translateX(20px);
+  background: white;
+}
+.practice-song-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  letter-spacing: -0.03em;
+  flex: 1;
+  margin-left: 16px;
+}
+.practice-song-title small {
+  font-size: 15px;
+  color: var(--muted);
+  letter-spacing: 0;
+}
+.practice-tabs {
+  margin: 8px 0 22px;
+}
+.icon-button,
+.player-controls button {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--wash);
+  border: 1px solid var(--edge);
+  flex: none;
+}
+.info-card {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  padding: 15px 20px;
+}
+.player-card {
+  grid-column: 2;
+  grid-row: 1;
+  padding: clamp(15px, 1.4vw, 22px);
+  background: linear-gradient(155deg, var(--soft), transparent 40%), var(--glass);
+}
+.test-track-label,
+.player-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.player-info {
+  flex-wrap: wrap;
+}
+.player-info > div {
+  flex: 1 1 119px;
+}
+.player-card .artwork {
+  width: 60px;
+}
+.player-info p,
+.test-track-label p {
+  font-size: 13px;
+}
+.player-info .eyebrow,
+.test-track-label .eyebrow {
+  font-size: 9px;
+  letter-spacing: 0.085em;
+}
+.player-info h3,
+.test-track-label h3 {
+  margin: 3px 0;
+}
+.player-card .waveform {
+  margin: 12px auto;
+  width: 100%;
+  color: var(--violet);
+}
+.player-card .waveform i {
+  width: 2%;
+}
+.music-playing .player-card .waveform i:nth-child(3n) {
+  color: var(--cyan);
+}
+.yt-wrap > div,
+.typing-test-video,
+.game-preview-video {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/9;
+  min-height: 200px;
+  border-radius: 13px;
+  overflow: hidden;
+  background: var(--bg);
+}
+.youtube-player-frame,
+.youtube-player-message {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.youtube-player-message {
+  background: var(--base);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--muted);
+  padding: 20px;
+  text-align: center;
+  font-size: 13px;
+}
+.yt-wrap > .youtube-player-message {
+  min-height: 100px;
+  aspect-ratio: auto;
+}
+.is-loading {
+  animation: load 1s infinite alternate;
+}
+@keyframes load {
+  to {
+    opacity: 0.4;
+    transform: scale(0.8);
+  }
+}
+.player-progress,
+.player-settings {
+  margin-top: 12px;
+}
+.seek-bar {
+  width: 100%;
+  height: 20px;
+  margin: 0;
+  cursor: pointer;
+}
+.player-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  border: none;
+  margin: 5px 0;
+  padding: 0;
+}
+.player-controls button {
+  gap: 2px;
+}
+.player-controls button:hover,
+.icon-button:hover {
+  background: var(--soft);
+}
+.player-controls .player-play {
+  background: var(--key);
+  color: white;
+  width: 52px;
+  height: 52px;
+  box-shadow: 0 5px 20px #7445ff44;
+}
+.player-controls .player-play:hover {
+  background: #8051ec;
+  transform: scale(1.06);
+}
+.player-settings label,
+.sync-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.player-settings label {
+  flex: 1;
+}
+.player-settings input {
+  width: 100%;
+}
+.sync-option {
+  margin-top: 10px;
+  min-height: 36px;
+  cursor: pointer;
+}
+.sync-option input {
+  width: 17px;
+  height: 17px;
+}
+@media (max-width: 1070px) {
+  .studio,
+  .practice-layout {
+    grid-template-columns: 1fr 298px;
+    gap: 15px;
+  }
+  .test-session-card,
+  .test-config,
+  .lyrics-panel {
+    padding: 16px;
+  }
+  .shortcut,
+  .duration-option small {
+    display: none;
+  }
+  .test-stats,
+  .stat-row,
+  .exercise-stats {
+    gap: 7px;
+  }
+  .test-stats small,
+  .stat-box small,
+  .exercise-stats small {
+    font-size: 10px;
+    letter-spacing: 0;
+  }
+}
+@media (max-width: 960px) {
+  .studio,
+  .practice-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .studio .test-session-card {
+    order: -1;
+  }
+  .practice-side {
+    display: contents;
+  }
+  .player-card {
+    display: grid;
+    column-gap: 20px;
+    grid-template-columns: 1fr 1fr;
+  }
+  .player-card > * {
+    grid-column: 2;
+  }
+  .yt-wrap,
+  .typing-test-video {
+    grid-row: 1/8;
+    grid-column: 1;
+    align-self: center;
+  }
+  .player-card .waveform {
+    height: 23px;
+    margin-block: 8px;
+  }
+  .player-info button {
+    min-height: 36px;
+  }
+}
+@media (max-width: 660px) {
+  .player-card {
+    display: block;
+  }
+  .test-stats small,
+  .stat-box small,
+  .exercise-stats small {
+    font-size: 9px;
+  }
+  .stat-box {
+    padding: 11px 4px;
+    text-align: center;
+    border-radius: 12px;
+  }
+  .stat-box b,
+  .test-stats b,
+  .exercise-stats b {
+    font-size: 19px;
+  }
+  .test-countdown {
+    min-height: 48px;
+    margin-bottom: 14px;
+    padding: 0 12px;
+  }
+  .test-config h3 {
+    font-size: 18px;
+  }
+  .duration-option {
+    padding: 15px 2px;
+    border-radius: 11px;
+  }
+  .duration-option b {
+    font-size: 15px;
+  }
+  .duration-options {
+    gap: 8px;
+  }
+  .test-stats {
+    gap: 4px;
+    grid-template-columns: 0.8fr 1.15fr 1.05fr 1.2fr 0.75fr;
+  }
+  .lyrics-view,
+  .test-lyrics-window {
+    height: clamp(156px, 27dvh, 260px);
+    margin: 12px 0;
+    font-size: 18px;
+  }
+  .lyric-line {
+    padding: 2px 6px;
+  }
+  .practice-song-title {
+    order: -1;
+    flex-basis: 100%;
+    margin: 0;
+  }
+  .practice-top {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .practice-top .back-link {
+    margin-right: auto;
+  }
+  .practice-tabs {
+    justify-content: space-between;
+    margin: 0 0 14px;
+  }
+  .practice-tabs button {
+    padding: 6px;
+    font-size: 13px;
+  }
+  .practice-toolbar {
+    gap: 6px;
+    margin-top: 10px;
+  }
+  .practice-toolbar button.tool-button {
+    flex: auto;
+    padding-inline: 7px;
+    font-size: 12px;
+    gap: 5px;
+  }
+  .practice-toolbar button.tool-button:first-child {
+    flex: auto;
+  }
+  .practice-toolbar button.tool-button:first-child > svg {
+    display: none;
+  }
+  .word-count,
+  .line-count,
+  .test-progress,
+  .progress-label,
+  .word-count small {
+    font-size: 10px;
+    letter-spacing: 0.02em;
+  }
+  .test-actions {
+    align-items: stretch;
+  }
+  .test-actions button {
+    flex: auto;
+  }
+  .test-result-copy {
+    font-size: 12px;
+  }
+  .player-info {
+    flex-wrap: nowrap;
+  }
+  .player-info button {
+    max-width: 76px;
+  }
+  .player-card .waveform {
+    height: 32px;
+  }
+  .player-progress,
+  .player-settings {
+    margin-top: 8px;
+  }
+}
+
+.mobile-play {
+  display: none;
+}
+@media (max-width: 960px) {
+  .mobile-play {
+    display: inline-flex;
+    font-size: 13px;
+    min-height: 42px;
+    padding: 8px 13px;
+  }
+}
+@media (max-width: 760px) {
+  body:has(.typing-input:focus) .dock {
+    display: none;
+  }
+  .typing-input:focus {
+    scroll-margin-block: 100px;
+  }
+  .practice-song-title {
+    font-size: 18px;
+  }
+}
+@media (max-width: 760px) and (max-height: 600px) {
+  body:has(.typing-input:focus) .site-header {
+    position: static;
+  }
+}

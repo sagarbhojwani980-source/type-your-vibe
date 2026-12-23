@@ -1,0 +1,195 @@
+/* The scene is a sibling of the application. Only opacity and transforms animate. */
+.ambience {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  contain: strict;
+  pointer-events: none;
+  z-index: -1;
+  background: linear-gradient(155deg, #100e20, #0a0b15 50%, #0c0d1b);
+}
+.ambience::before,
+.ambience::after {
+  content: '';
+  position: absolute;
+  width: 84%;
+  height: 95%;
+  left: -26%;
+  top: -17%;
+  background: radial-gradient(ellipse, #753cfa40, #6031b819 48%, transparent 70%);
+  animation: bloom 23s ease-in-out infinite alternate;
+}
+.ambience::after {
+  left: 53%;
+  top: 4%;
+  background: radial-gradient(ellipse, #166add40, #285ee819 45%, transparent 69%);
+  animation: bloom 29s -15s ease-in-out infinite alternate-reverse;
+}
+.soundscape {
+  position: absolute;
+  left: -7%;
+  width: 114%;
+  height: clamp(260px, 38vh, 460px);
+  top: clamp(275px, 40vh, 480px);
+  opacity: 0.23;
+  animation: swell 17s ease-in-out infinite alternate;
+}
+.lights i,
+.accents > * {
+  position: absolute;
+  color: #b189ff;
+  opacity: 0.45;
+  animation: drift 20s infinite ease-in-out alternate;
+}
+.lights i {
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 0 8px 1px currentColor;
+}
+.lights i:nth-child(3n),
+.accents > :nth-child(2n) {
+  color: #73cbff;
+}
+.lights i:nth-child(4n) {
+  color: #e0c1ff;
+}
+.accents > * {
+  --drift: 22px;
+  --alpha: 0.28;
+  opacity: var(--alpha);
+  filter: drop-shadow(0 0 7px currentColor);
+}
+.accents > :nth-child(1) {
+  left: 1.2%;
+  top: 24%;
+  width: 30px;
+  height: 30px;
+}
+.accents > :nth-child(2) {
+  right: 6%;
+  top: 21%;
+  animation-delay: -13s;
+}
+.accents > :nth-child(3) {
+  left: 48%;
+  top: 63%;
+  animation-delay: -8s;
+  width: 19px;
+}
+.accents > :nth-child(4) {
+  left: 1.3%;
+  top: 83%;
+  animation-delay: -4s;
+}
+.accents > :nth-child(5) {
+  right: 3%;
+  bottom: 12%;
+  animation-delay: -18s;
+}
+.ambient-eq {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.ambient-eq:nth-child(6) {
+  top: 66%;
+  right: 25%;
+  animation-delay: -6s;
+}
+.ambient-eq:nth-child(7) {
+  top: 20%;
+  left: 48%;
+  animation-delay: -15s;
+}
+.ambient-eq i {
+  width: 2px;
+  border-radius: 5px;
+  background: currentColor;
+  animation: sound 1.9s ease-in-out infinite alternate;
+}
+@keyframes sound {
+  from {
+    transform: scaleY(0.3);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+@keyframes bloom {
+  to {
+    transform: translate(14%, 13%) scale(1.15);
+    opacity: 0.68;
+  }
+}
+@keyframes swell {
+  to {
+    transform: translate(-4%, 7%) scaleY(0.86);
+    opacity: 0.14;
+  }
+}
+@keyframes drift {
+  0% {
+    opacity: 0.09;
+    transform: translate(-12px, var(--drift)) rotate(-12deg);
+  }
+  47% {
+    opacity: var(--alpha, 0.68);
+    transform: translate(5px, 0);
+  }
+  100% {
+    opacity: 0.13;
+    transform: translate(-4px, calc(-1 * var(--drift))) rotate(12deg);
+  }
+}
+@media (max-width: 1140px) {
+  .accents > * {
+    --alpha: 0.17;
+  }
+  .accents > :nth-child(1) {
+    left: 0;
+  }
+  .accents > :nth-child(7) {
+    left: 42%;
+  }
+}
+@media (max-width: 860px) {
+  .accents > :nth-child(7) {
+    left: auto;
+    right: 6%;
+    top: 36%;
+  }
+}
+@media (max-width: 760px) {
+  .lights i:nth-child(n + 19),
+  .accents > :nth-child(n + 4):not(:nth-child(6)) {
+    display: none;
+  }
+  .ambience::before,
+  .ambience::after {
+    width: 120%;
+    height: 80%;
+  }
+  .accents > :nth-child(1) {
+    left: 86%;
+  }
+  .accents > :nth-child(2) {
+    right: 7%;
+    top: 49%;
+  }
+  .accents > :nth-child(6) {
+    right: 17%;
+    top: 91%;
+  }
+  .soundscape {
+    width: 160%;
+    left: -42%;
+    opacity: 0.13;
+  }
+}
+.page-hidden *,
+.page-hidden *::before,
+.page-hidden *::after {
+  animation-play-state: paused !important;
+}

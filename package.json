@@ -1,0 +1,24 @@
+{
+  "name": "type-your-vibe",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "songs:batch": "node scripts/import-song-batch.mjs && node scripts/cleanup-inactive-songs.mjs",
+    "songs:validate": "node scripts/validate-song-data.mjs",
+    "predev": "node scripts/cleanup-inactive-songs.mjs",
+    "prebuild": "node scripts/cleanup-inactive-songs.mjs",
+    "songs:clean": "node scripts/cleanup-inactive-songs.mjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "lucide-react": "^0.468.0"
+  },
+  "devDependencies": {}
+}

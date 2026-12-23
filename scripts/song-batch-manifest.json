@@ -1,0 +1,84 @@
+{
+  "batchName": "Active Song Batch — Perfect and Alone added",
+  "lyricsProvider": "Lyricsify",
+  "lyricsProviderWebsite": "https://www.lyricsify.com/",
+  "lrcInputDirectory": "scripts/lyricsify-lrc",
+  "notes": "The importer parses locally supplied LRC files. It does not scrape Lyricsify or bypass access controls. Add only LRC material you are authorized to store and use.",
+  "songs": [
+    {
+      "title": "Sapphire",
+      "artists": [
+        "Ed Sheeran"
+      ],
+      "youtubeUrl": "https://youtu.be/JgDNFQ2RaLQ",
+      "videoId": "JgDNFQ2RaLQ",
+      "songId": "sapphire-ed-sheeran",
+      "filename": "sapphire-ed-sheeran-song.json",
+      "genre": "Pop",
+      "language": "Multilingual",
+      "lyricsifySearchQuery": "Sapphire Ed Sheeran",
+      "coverImage": "https://i.ytimg.com/vi/JgDNFQ2RaLQ/hqdefault.jpg"
+    },
+    {
+      "title": "Let Me Love You",
+      "artists": [
+        "DJ Snake",
+        "Justin Bieber"
+      ],
+      "youtubeUrl": "https://youtu.be/euCqAq6BRa4",
+      "videoId": "euCqAq6BRa4",
+      "songId": "let-me-love-you-dj-snake-justin-bieber",
+      "filename": "let-me-love-you-dj-snake-song.json",
+      "genre": "EDM / Pop",
+      "language": "English",
+      "lyricsifySearchQuery": "Let Me Love You DJ Snake Justin Bieber",
+      "coverImage": "https://i.ytimg.com/vi/euCqAq6BRa4/hqdefault.jpg"
+    },
+    {
+      "title": "lovely",
+      "artists": [
+        "Billie Eilish",
+        "Khalid"
+      ],
+      "youtubeUrl": "https://youtu.be/8VLXHyHRXjc",
+      "videoId": "8VLXHyHRXjc",
+      "songId": "lovely-billie-eilish-khalid",
+      "filename": "lovely-billie-eilish-khalid-song.json",
+      "genre": "Pop",
+      "language": "English",
+      "lyricsifySearchQuery": "lovely Billie Eilish Khalid",
+      "coverImage": "https://i.ytimg.com/vi/8VLXHyHRXjc/hqdefault.jpg"
+    },
+    {
+      "title": "Perfect",
+      "artists": [
+        "Ed Sheeran"
+      ],
+      "youtubeUrl": "https://youtu.be/iKzRIweSBLA",
+      "videoId": "iKzRIweSBLA",
+      "songId": "perfect-ed-sheeran",
+      "filename": "perfect-ed-sheeran-song.json",
+      "genre": "Pop",
+      "language": "English",
+      "difficulty": "Beginner",
+      "lyricsifySearchQuery": "Perfect Ed Sheeran",
+      "coverImage": "https://i.ytimg.com/vi/iKzRIweSBLA/hqdefault.jpg"
+    },
+    {
+      "title": "Alone",
+      "artists": [
+        "Alan Walker"
+      ],
+      "youtubeUrl": "https://youtu.be/1-xGerv5FOk",
+      "videoId": "1-xGerv5FOk",
+      "songId": "alone-alan-walker",
+      "filename": "alone-alan-walker-song.json",
+      "genre": "EDM",
+      "language": "English",
+      "durationSeconds": 164,
+      "difficulty": "Intermediate",
+      "lyricsifySearchQuery": "Alone Alan Walker",
+      "coverImage": "https://i.ytimg.com/vi/1-xGerv5FOk/hqdefault.jpg"
+    }
+  ]
+}

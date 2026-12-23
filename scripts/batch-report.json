@@ -1,0 +1,115 @@
+{
+  "batchName": "Active Song Batch — Perfect and Alone added",
+  "processedAt": "2026-12-05T14:27:50.983Z",
+  "lyricsProvider": "Lyricsify",
+  "policy": "No site scraping or private endpoint access; only local authorized LRC inputs are parsed.",
+  "totals": {
+    "songs": 5,
+    "ready": 5,
+    "awaitingLrc": 0,
+    "failed": 0
+  },
+  "songs": [
+    {
+      "id": "sapphire-ed-sheeran",
+      "title": "Sapphire",
+      "artists": [
+        "Ed Sheeran"
+      ],
+      "videoId": "JgDNFQ2RaLQ",
+      "lyricsifySearchQuery": "Sapphire Ed Sheeran",
+      "lyricsifyWebsite": "https://www.lyricsify.com/",
+      "lyricsifyResultVerified": false,
+      "lyricsRetrieved": true,
+      "lrcFound": true,
+      "timestampsValidated": true,
+      "registered": true,
+      "status": "ready_pending_runtime_duration_check",
+      "notes": [
+        "Imported 89 timestamped lines from sapphire-ed-sheeran.lrc.",
+        "Video duration will be checked against the YouTube player at runtime."
+      ]
+    },
+    {
+      "id": "let-me-love-you-dj-snake-justin-bieber",
+      "title": "Let Me Love You",
+      "artists": [
+        "DJ Snake",
+        "Justin Bieber"
+      ],
+      "videoId": "euCqAq6BRa4",
+      "lyricsifySearchQuery": "Let Me Love You DJ Snake Justin Bieber",
+      "lyricsifyWebsite": "https://www.lyricsify.com/",
+      "lyricsifyResultVerified": false,
+      "lyricsRetrieved": true,
+      "lrcFound": true,
+      "timestampsValidated": true,
+      "registered": true,
+      "status": "ready_pending_runtime_duration_check",
+      "notes": [
+        "Imported 52 timestamped lines from let-me-love-you-dj-snake-justin-bieber.lrc.",
+        "Video duration will be checked against the YouTube player at runtime."
+      ]
+    },
+    {
+      "id": "lovely-billie-eilish-khalid",
+      "title": "lovely",
+      "artists": [
+        "Billie Eilish",
+        "Khalid"
+      ],
+      "videoId": "8VLXHyHRXjc",
+      "lyricsifySearchQuery": "lovely Billie Eilish Khalid",
+      "lyricsifyWebsite": "https://www.lyricsify.com/",
+      "lyricsifyResultVerified": false,
+      "lyricsRetrieved": true,
+      "lrcFound": true,
+      "timestampsValidated": true,
+      "registered": true,
+      "status": "ready_pending_runtime_duration_check",
+      "notes": [
+        "Imported 28 timestamped lines from lovely-billie-eilish-khalid.lrc.",
+        "Video duration will be checked against the YouTube player at runtime."
+      ]
+    },
+    {
+      "id": "perfect-ed-sheeran",
+      "title": "Perfect",
+      "artists": [
+        "Ed Sheeran"
+      ],
+      "videoId": "iKzRIweSBLA",
+      "lyricsifySearchQuery": "Perfect Ed Sheeran",
+      "lyricsifyWebsite": "https://www.lyricsify.com/",
+      "lyricsifyResultVerified": false,
+      "lyricsRetrieved": true,
+      "lrcFound": true,
+      "timestampsValidated": true,
+      "registered": true,
+      "status": "ready_pending_runtime_duration_check",
+      "notes": [
+        "Imported 34 timestamped lines from perfect-ed-sheeran.lrc.",
+        "Video duration will be checked against the YouTube player at runtime."
+      ]
+    },
+    {
+      "id": "alone-alan-walker",
+      "title": "Alone",
+      "artists": [
+        "Alan Walker"
+      ],
+      "videoId": "1-xGerv5FOk",
+      "lyricsifySearchQuery": "Alone Alan Walker",
+      "lyricsifyWebsite": "https://www.lyricsify.com/",
+      "lyricsifyResultVerified": false,
+      "lyricsRetrieved": true,
+      "lrcFound": true,
+      "timestampsValidated": true,
+      "registered": true,
+      "status": "ready",
+      "notes": [
+        "Imported 24 timestamped lines from alone-alan-walker.lrc."
+      ]
+    }
+  ]
+}

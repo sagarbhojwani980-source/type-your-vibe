@@ -1,0 +1,237 @@
+{
+  "id": "the-spectre-alan-walker",
+  "title": "The Spectre",
+  "artists": [
+    "Alan Walker"
+  ],
+  "genre": "Electronic / EDM",
+  "language": "English",
+  "durationSeconds": 207,
+  "wordCount": 160,
+  "youtubeId": "wJnBTPUQS5A",
+  "coverImage": "https://i.ytimg.com/vi/wJnBTPUQS5A/hqdefault.jpg",
+  "difficulty": "Intermediate",
+  "lyrics": [
+    "Hello, hello",
+    "Can you hear me",
+    "as I scream your name",
+    "Hello, hello",
+    "Do you meet me",
+    "before I fade away",
+    "Is this the place that I call home",
+    "To find what I've become",
+    "Walk along the path unknown",
+    "We live, we love, we lie",
+    "Deep in the dark I don't need the light",
+    "There's a ghost inside me",
+    "It all belongs to the other side",
+    "We live, we love, we lie",
+    "(We live, we love, we lie)",
+    "Hello, hello",
+    "Nice to meet your",
+    "voice inside my head",
+    "Hello, hello",
+    "I believe you",
+    "How can I forget",
+    "Is this the place that I call home",
+    "To find what I've become",
+    "Walk along the path unknown",
+    "We live, we love, we lie",
+    "Deep in the dark I don't need the light",
+    "There's a ghost inside me",
+    "It all belongs to the other side",
+    "We live, we love, we lie",
+    "(We live, we love, we lie)",
+    "We live, we love, we lie"
+  ],
+  "timestamps": [
+    12.5,
+    14.54,
+    17.37,
+    20.18,
+    22.12,
+    24.99,
+    27.58,
+    32.29,
+    35.09,
+    39.79,
+    43.4,
+    47.38,
+    50.77,
+    55.12,
+    62.59,
+    88.17,
+    90.02,
+    92.96,
+    95.51,
+    97.5,
+    100.46,
+    103.36,
+    107.95,
+    110.59,
+    114.9,
+    118.18,
+    122.13,
+    125.64,
+    130.06,
+    137.34,
+    144.92
+  ],
+  "timestampsRequired": true,
+  "source": "https://www.youtube.com/watch?v=wJnBTPUQS5A",
+  "lyricsSource": "User-provided timestamped lyrics",
+  "timestampSource": "User-provided LRC",
+  "lyricsProvidedByOwner": true,
+  "dataStatus": "ready",
+  "timedEntries": [
+    {
+      "time": 11.86,
+      "text": ""
+    },
+    {
+      "time": 12.5,
+      "text": "Hello, hello"
+    },
+    {
+      "time": 14.54,
+      "text": "Can you hear me"
+    },
+    {
+      "time": 17.37,
+      "text": "as I scream your name"
+    },
+    {
+      "time": 20.18,
+      "text": "Hello, hello"
+    },
+    {
+      "time": 22.12,
+      "text": "Do you meet me"
+    },
+    {
+      "time": 24.99,
+      "text": "before I fade away"
+    },
+    {
+      "time": 27.58,
+      "text": "Is this the place that I call home"
+    },
+    {
+      "time": 32.29,
+      "text": "To find what I've become"
+    },
+    {
+      "time": 35.09,
+      "text": "Walk along the path unknown"
+    },
+    {
+      "time": 39.79,
+      "text": "We live, we love, we lie"
+    },
+    {
+      "time": 43.4,
+      "text": "Deep in the dark I don't need the light"
+    },
+    {
+      "time": 47.38,
+      "text": "There's a ghost inside me"
+    },
+    {
+      "time": 50.77,
+      "text": "It all belongs to the other side"
+    },
+    {
+      "time": 55.12,
+      "text": "We live, we love, we lie"
+    },
+    {
+      "time": 58.87,
+      "text": ""
+    },
+    {
+      "time": 62.59,
+      "text": "(We live, we love, we lie)"
+    },
+    {
+      "time": 65.98,
+      "text": ""
+    },
+    {
+      "time": 88.17,
+      "text": "Hello, hello"
+    },
+    {
+      "time": 90.02,
+      "text": "Nice to meet your"
+    },
+    {
+      "time": 92.96,
+      "text": "voice inside my head"
+    },
+    {
+      "time": 95.51,
+      "text": "Hello, hello"
+    },
+    {
+      "time": 97.5,
+      "text": "I believe you"
+    },
+    {
+      "time": 100.46,
+      "text": "How can I forget"
+    },
+    {
+      "time": 103.36,
+      "text": "Is this the place that I call home"
+    },
+    {
+      "time": 107.95,
+      "text": "To find what I've become"
+    },
+    {
+      "time": 110.59,
+      "text": "Walk along the path unknown"
+    },
+    {
+      "time": 114.9,
+      "text": "We live, we love, we lie"
+    },
+    {
+      "time": 118.18,
+      "text": "Deep in the dark I don't need the light"
+    },
+    {
+      "time": 122.13,
+      "text": "There's a ghost inside me"
+    },
+    {
+      "time": 125.64,
+      "text": "It all belongs to the other side"
+    },
+    {
+      "time": 130.06,
+      "text": "We live, we love, we lie"
+    },
+    {
+      "time": 132.59,
+      "text": ""
+    },
+    {
+      "time": 137.34,
+      "text": "(We live, we love, we lie)"
+    },
+    {
+      "time": 140.47,
+      "text": ""
+    },
+    {
+      "time": 144.92,
+      "text": "We live, we love, we lie"
+    },
+    {
+      "time": 147.68,
+      "text": ""
+    }
+  ],
+  "sourceCredits": "Alan Walker — The Spectre"
+}

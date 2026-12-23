@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "description": "Allowlisted song IDs shown by Type Your Vibe. Updated by the developer-only batch importer.",
+  "coreSongIds": [
+    "snowman-sia",
+    "faded-alan-walker",
+    "on-my-way-alan-walker",
+    "headlights-alan-walker",
+    "the-spectre-alan-walker",
+    "bye-bye-bye-nsync"
+  ],
+  "preservedGeneratedSongIds": [
+    "shape-of-you-ed-sheeran"
+  ],
+  "batchSongIds": [
+    "sapphire-ed-sheeran",
+    "let-me-love-you-dj-snake-justin-bieber",
+    "lovely-billie-eilish-khalid",
+    "perfect-ed-sheeran",
+    "alone-alan-walker"
+  ],
+  "generatedSongIds": [
+    "shape-of-you-ed-sheeran",
+    "sapphire-ed-sheeran",
+    "let-me-love-you-dj-snake-justin-bieber",
+    "lovely-billie-eilish-khalid",
+    "perfect-ed-sheeran",
+    "alone-alan-walker"
+  ],
+  "songIds": [
+    "snowman-sia",
+    "faded-alan-walker",
+    "on-my-way-alan-walker",
+    "shape-of-you-ed-sheeran",
+    "sapphire-ed-sheeran",
+    "let-me-love-you-dj-snake-justin-bieber",
+    "lovely-billie-eilish-khalid",
+    "perfect-ed-sheeran",
+    "alone-alan-walker",
+    "headlights-alan-walker",
+    "the-spectre-alan-walker",
+    "bye-bye-bye-nsync"
+  ]
+}
